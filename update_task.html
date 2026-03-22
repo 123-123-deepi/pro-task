@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Update Task Status</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="utb">
+    <div class="utd">
+        <h1 class="heading12">Update Task Status</h1>
+        <form action="update_task.php" method="POST" class="utf">
+            <input type="number" name="TaskId" placeholder="Task Id" required>
+            <select name="status" required class="uts">
+                <option value="Finished" class="uto">Finished</option>
+                <option value="Pending" class="uto">Pending</option>
+            </select><br><br>
+            <button type="submit" class="btn">Update Status</button>
+        </form>
+    </div>
+</body>
+</html>
